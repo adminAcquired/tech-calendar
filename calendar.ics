@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:AMP Earnings Calendar
+X-WR-RELCALID:amp.calendar.earnings
+X-WR-CALDESC:Full S&P 500 earnings dates, auto-updated from Finnhub.
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270316
+DESCRIPTION:Ticker: GIS\nFiscal Qtr: 3\nEstimate EPS: 0.6023\nEst. Revenue: 4.38 B\nSource: Finnhub
+SUMMARY:GIS Q3 Earnings
+UID:v1-ea0b2c7ead3d19c7dc668b9864d3bffc18efc062ba5ea12a55536917670fe77b@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270318
+DESCRIPTION:Ticker: ACN\nFiscal Qtr: 2\nEstimate EPS: 2.9618\nEst. Revenue: 18.48 B\nSource: Finnhub
+SUMMARY:ACN Q2 Earnings
+UID:v1-f268c69315570353ba2111e74ff13383d42020b19b65b614357071a7f6437e6d@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270303
+DESCRIPTION:Ticker: CIEN\nFiscal Qtr: 1\nEstimate EPS: 2.4192\nEst. Revenue: 1.89 B\nSource: Finnhub
+SUMMARY:CIEN Q1 Earnings
+UID:v1-cdb95fdc9519c7ec4b6b0ff26777b4cdd86408957ab4a625cea45550c5a39f11@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270310
+DESCRIPTION:Ticker: LEN\nFiscal Qtr: 1\nEstimate EPS: 0.0852\nEst. Revenue: 5.83 B\nSource: Finnhub
+SUMMARY:LEN Q1 Earnings
+UID:v1-1a4574b61b6d0c3e0e330a78345bdbadcbfb3f9cbf43fac00eee7c0c12224c3c@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270308
+DESCRIPTION:Ticker: HPE\nFiscal Qtr: 1\nEstimate EPS: 1.3747\nEst. Revenue: 14.47 B\nSource: Finnhub
+SUMMARY:HPE Q1 Earnings
+UID:v1-cf4fe920d4299252b16922dcbf40668f456d1b18df26307b28c5c61df5c65530@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DESCRIPTION:Ticker: CCL\nFiscal Qtr: 1\nEstimate EPS: 0.0889\nEst. Revenue: 6.24 B\nSource: Finnhub
+SUMMARY:CCL Q1 Earnings
+UID:v1-137acf9736dc1eaf4c74ef3f22dde54109491ac6bcbf46759a5ff4d94ea39573@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270323
+DESCRIPTION:Ticker: CTAS\nFiscal Qtr: 3\nEstimate EPS: 1.3788\nEst. Revenue: 3.09 B\nSource: Finnhub
+SUMMARY:CTAS Q3 Earnings
+UID:v1-f5f676a5311895b8e21adcae45a018508404f9a254023155cb980de2625e3337@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270308
+DESCRIPTION:Ticker: ORCL\nFiscal Qtr: 3\nEstimate EPS: 2.1148\nEst. Revenue: 24.32 B\nSource: Finnhub
+SUMMARY:ORCL Q3 Earnings
+UID:v1-8f8e9acc84594debf44310ce1e913f7e03e2c6a9051ff18c7cb087f522af22fa@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270323
+DESCRIPTION:Ticker: PAYX\nFiscal Qtr: 3\nEstimate EPS: 1.902\nEst. Revenue: 1.95 B\nSource: Finnhub
+SUMMARY:PAYX Q3 Earnings
+UID:v1-4aed21f63b6f2cc7d2825f2dfc64d288570c038d03267c8d22e00c35f3704caf@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270316
+DESCRIPTION:Ticker: JBL\nFiscal Qtr: 2\nEstimate EPS: 5.208\nEst. Revenue: 12.06 B\nSource: Finnhub
+SUMMARY:JBL Q2 Earnings
+UID:v1-9cbb472c3f4f46851f2c8506f71093d08316ae3e5e2cb6b0fb6766f3882395e0@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270310
+DESCRIPTION:Ticker: ADBE\nFiscal Qtr: 1\nEstimate EPS: 7.4407\nEst. Revenue: 7.46 B\nSource: Finnhub
+SUMMARY:ADBE Q1 Earnings
+UID:v1-de9abfabad3d7a93aaa95e285fd64de658c47c8bb0a67c6566d071301025b911@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270329
+DESCRIPTION:Ticker: NKE\nFiscal Qtr: 3\nEstimate EPS: 0.2439\nEst. Revenue: 10.24 B\nSource: Finnhub
+SUMMARY:NKE Q3 Earnings
+UID:v1-6347a271f758714d7c967ffd31bc8891de524a07f5e48d85691a2e3fc47294ac@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:Ticker: COST\nFiscal Qtr: 2\nEstimate EPS: 4.965\nEst. Revenue: 78.19 B\nSource: Finnhub
+SUMMARY:COST Q2 Earnings
+UID:v1-49f1c0e3e1b0c9974bb785cc269cdb15878198d99de62c6e5417cad5c021764b@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:Ticker: NTAP\nFiscal Qtr: 3\nEstimate EPS: 2.9662\nEst. Revenue: 2.37 B\nSource: Finnhub
+SUMMARY:NTAP Q3 Earnings
+UID:v1-2ad7f2ab5bd34972cbc2d9b4a800af792b07eb47294c36da1f5afdaec621866e@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270308
+DESCRIPTION:Ticker: CASY\nFiscal Qtr: 3\nEstimate EPS: 4.4346\nEst. Revenue: 5.00 B\nSource: Finnhub
+SUMMARY:CASY Q3 Earnings
+UID:v1-23da55da012afee75fc0111826ad041d66dfcc493235cb654b51db04286ed920@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270329
+DESCRIPTION:Ticker: FDS\nFiscal Qtr: 2\nEstimate EPS: 4.9318\nEst. Revenue: 653.4 M\nSource: Finnhub
+SUMMARY:FDS Q2 Earnings
+UID:v1-c8f242895d7e4c0206bd2fb70973ec903519316d6fa613f69d23679577ea615c@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270317
+DESCRIPTION:Ticker: DRI\nFiscal Qtr: 3\nEstimate EPS: 3.2996\nEst. Revenue: 3.59 B\nSource: Finnhub
+SUMMARY:DRI Q3 Earnings
+UID:v1-77af48f60dc095a1054d50a55b0bbe57082be40088f1f03c7234a0a54a6f4db1@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270329
+DESCRIPTION:Ticker: MKC\nFiscal Qtr: 1\nEstimate EPS: 0.6518\nEst. Revenue: 1.98 B\nSource: Finnhub
+SUMMARY:MKC Q1 Earnings
+UID:v1-471057b79f9baa5bce491ef5f6f678b6f01431d75db108c2f2db07c26ba97924@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270317
+DESCRIPTION:Ticker: FDX\nFiscal Qtr: 3\nEstimate EPS: 4.5687\nEst. Revenue: 23.88 B\nSource: Finnhub
+SUMMARY:FDX Q3 Earnings
+UID:v1-fef273a79bb8da911f2f9fed45a6d06a68f5ccb756b00f14cecc2ab80a57da50@amp.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270316
+DESCRIPTION:Ticker: MU\nFiscal Qtr: 2\nEstimate EPS: 44.8094\nEst. Revenue: 70.20 B\nSource: Finnhub
+SUMMARY:MU Q2 Earnings
+UID:v1-36fb03c91cf49ffa7a6361c2d7ac94cac4bd505cb1275ba11f0ee29547670044@amp.calendar.earnings
+END:VEVENT
+END:VCALENDAR
